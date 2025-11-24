@@ -1,0 +1,121 @@
+[
+  {
+    "id": "866f86f9-a7bd-4b3a-aea9-c9277c17cb34",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 35000,
+    "type": "Purchase",
+    "createdAt": "2025-10-23T16:52:54.204Z"
+  },
+  {
+    "id": "c1133efd-5ff4-497c-9bc0-5f02346caee6",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 105000,
+    "type": "Purchase",
+    "createdAt": "2025-10-23T16:58:48.799Z"
+  },
+  {
+    "id": "175f17a5-ec06-474b-a4fb-6da8809f5344",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 105000,
+    "type": "Purchase",
+    "createdAt": "2025-10-23T16:58:59.123Z"
+  },
+  {
+    "id": "3abd68d5-5797-4abe-bef0-b490dc5560e5",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 35000,
+    "type": "Purchase",
+    "createdAt": "2025-10-23T16:59:06.754Z"
+  },
+  {
+    "id": "c28f180c-a504-49ab-9aff-804166c6a503",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 18000,
+    "type": "Purchase",
+    "createdAt": "2025-10-23T17:00:34.794Z"
+  },
+  {
+    "id": "05b5fc5c-636a-4dfa-89cc-741dee1bdb46",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 105000,
+    "type": "Purchase",
+    "createdAt": "2025-10-23T19:22:56.853Z"
+  },
+  {
+    "id": "e70b209a-f3e7-44b2-89e7-64a1eb331158",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 240000,
+    "type": "Purchase",
+    "createdAt": "2025-10-23T19:26:34.220Z"
+  },
+  {
+    "id": "b71a2cd5-2ec7-4d7d-8972-04168f5861a3",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 240000,
+    "type": "Purchase",
+    "createdAt": "2025-10-24T11:25:45.114Z"
+  },
+  {
+    "id": "5775ae2f-00fa-4cf5-ae81-857778195fd3",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 240000,
+    "type": "Purchase",
+    "createdAt": "2025-10-24T20:55:49.657Z"
+  },
+  {
+    "id": "007d1d98-8f56-42ab-a70b-180fef7e0a46",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 240000,
+    "type": "Purchase",
+    "createdAt": "2025-10-24T22:44:51.758Z"
+  },
+  {
+    "id": "5b798ce4-23f5-4746-a8f2-1ef505f01e3d",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 240000,
+    "type": "Purchase",
+    "createdAt": "2025-10-24T23:55:09.790Z"
+  },
+  {
+    "id": "b4da9dee-6fac-49a9-97d8-f9160e3627d4",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 35000,
+    "type": "Purchase",
+    "createdAt": "2025-10-25T02:27:17.890Z"
+  },
+  {
+    "id": "820f8c6f-fab4-4467-81fb-402973ea5449",
+    "userId": "00b5f39c-4414-4b3b-83c3-ebe548dfd0c6",
+    "amount": 105000,
+    "type": "Purchase",
+    "createdAt": "2025-10-25T03:00:39.229Z"
+  },
+  {
+    "id": "d2c2aa4e-f803-4778-8884-808b383b1f86",
+    "userId": "00b5f39c-4414-4b3b-83c3-ebe548dfd0c6",
+    "amount": 105000,
+    "type": "Purchase",
+    "createdAt": "2025-10-25T03:02:33.545Z"
+  },
+  {
+    "id": "201fd698-dab1-432f-a1f9-aa7dbca43d33",
+    "userId": "00b5f39c-4414-4b3b-83c3-ebe548dfd0c6",
+    "amount": 105000,
+    "type": "Purchase",
+    "createdAt": "2025-10-25T03:02:46.894Z"
+  },
+  {
+    "id": "5e1ef1bc-1ee6-4984-84ca-e725edaf8bce",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 105000,
+    "type": "Purchase",
+    "createdAt": "2025-10-25T03:49:24.520Z"
+  },
+  {
+    "id": "673ee3ef-072c-47f4-93bc-5c6975ea9223",
+    "userId": "3f551d5b-9abb-41c6-988c-3f18a680eddd",
+    "amount": 240000,
+    "type": "Purchase",
+    "createdAt": "2025-10-25T04:42:08.417Z"
+  }
+]
